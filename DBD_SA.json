@@ -1,8 +1,8 @@
 {
 	"Name": "DBD SA",
-	"Version": 1786878448,
+	"Version": 1796237479,
 	"MaxPerkRepetition": 1,
-	"GlobalNotes": "perks pra killers mudadas (spirit, nurse, freddy, blight e ghoul)\n\njason liberado",
+	"GlobalNotes": "",
 	"Tiers": [
 		{
 			"Name": "General",
@@ -13,6 +13,7 @@
 				"7",
 				"300",
 				"258",
+				"324",
 				"11",
 				"13",
 				"14",
@@ -76,6 +77,7 @@
 				"98",
 				"100",
 				"103",
+				"325",
 				"275",
 				"105",
 				"106",
@@ -93,6 +95,7 @@
 				"290",
 				"287",
 				"120",
+				"326",
 				"124",
 				"126",
 				"304",
@@ -137,8 +140,10 @@
 				"264",
 				"186",
 				"265",
+				"322",
 				"194",
 				"256",
+				"323",
 				"195",
 				"196",
 				"198",
@@ -442,6 +447,7 @@
 				"154",
 				"170",
 				"172",
+				"317",
 				"151",
 				"204",
 				"225"
@@ -528,6 +534,7 @@
 				"154",
 				"170",
 				"184",
+				"317",
 				"195",
 				"151",
 				"204",
@@ -1294,6 +1301,7 @@
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [
 				"191",
+				"317",
 				"199",
 				"200",
 				"219",
@@ -1391,6 +1399,7 @@
 			"KillerIndvPerkBans": [
 				"170",
 				"181",
+				"317",
 				"200",
 				"151"
 			],
@@ -2156,6 +2165,7 @@
 				"170",
 				"172",
 				"184",
+				"317",
 				"151",
 				"204",
 				"220",
@@ -3171,6 +3181,7 @@
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [
 				"170",
+				"317",
 				"200",
 				"151"
 			],
@@ -3646,6 +3657,7 @@
 			"KillerIndvPerkBans": [
 				"170",
 				"181",
+				"317",
 				"200",
 				"151"
 			],
@@ -3828,6 +3840,7 @@
 				"157",
 				"170",
 				"172",
+				"317",
 				"200",
 				"151"
 			],
@@ -4237,15 +4250,11 @@
 				"183",
 				"243",
 				"264",
+				"317",
 				"200",
 				"151"
 			],
-			"KillerComboPerkBans": [
-				[
-					"210",
-					"160"
-				]
-			],
+			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [
 				"20",
 				"21",
@@ -4345,6 +4354,108 @@
 			"KillerOfferings": [
 				5
 			]
+		},
+		{
+			"Name": "The Judgment",
+			"KillerNotes": "",
+			"IsDisabled": false,
+			"Map": [
+				0
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Terrifier",
+			"KillerNotes": "",
+			"IsDisabled": false,
+			"Map": [
+				0
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
 		}
 	]
 }
